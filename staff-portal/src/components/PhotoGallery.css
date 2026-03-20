@@ -1,0 +1,37 @@
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.photo-item {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.photo-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.photo-caption {
+  margin: 8px 12px 4px;
+  font-size: 14px;
+  color: #333;
+}
+
+.photo-date {
+  margin: 0 12px 12px;
+  font-size: 12px;
+  color: #888;
+}
+
+.no-photos {
+  text-align: center;
+  color: #888;
+  padding: 40px;
+}
